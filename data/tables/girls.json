@@ -14789,6 +14789,153 @@
      ]
     }
    ]
+  },
+  {
+   "id": 31126,
+   "name": "Kashin Koji",
+   "tiers": [
+    {
+     "heroId": 31126,
+     "grade": "UR·EX",
+     "star": 7,
+     "head": "head31126",
+     "element": "Flower",
+     "type": "Intellect",
+     "leader": true,
+     "skills": [
+      {
+       "name": "Blood Temptation",
+       "text": "Attacks a single enemy, prioritizing the enemy hero with the lowest remaining HP, dealing {{300%}} DMG and stealing HP equal to {{<50% of Kashin Koji's ATK>}} from the target, then stores {{100%}} of the stolen HP as Energy for Kashin Koji's [Bloodweb Reservoir].\n\n[Bloodweb Reservoir]:\nAt the start of the round, if the bearer's HP is below {{35%}} of their Max HP, consumes all Energy from [Bloodweb Reservoir] to restore HP equal to {{<80% of consumed Energy>}}. Can trigger up to {{2}} times per battle. [Bloodweb Reservoir]'s Energy capacity cannot exceed {{<600% of Kashin Koji's initial ATK upon entering battle>}}. Lasts the entire battle. Cannot be dispelled. Cannot be stacked.",
+       "icon": "skillicon_31126201"
+      },
+      {
+       "name": "Moonlit Feast",
+       "text": "Attacks all enemies, dealing {{200%}} DMG, and inflicts {{1}} stack of [Bloodshadow Mark] on {{3}} random enemy heroes.\n\nFor each target inflicted with [Bloodshadow Mark], deals additional DMG equal to {{<20% of remaining Energy in [Bloodweb Reservoir]>}} (up to {{100%}} of Kashin Koji's ATK), then steals HP equal to {{<50% of Kashin Koji's ATK>}} from these {{3}} enemy heroes, storing {{100%}} of the stolen HP as Energy for Kashin Koji's [Bloodweb Reservoir].\n\n[Bloodshadow Mark]:\nEvery time affected target performs a Normal Attack, Skill, ULT/Mega ULT or Counterattack, Kashin Koji has {{50%}} chance to execute a Follow-Up Attack against them using her Skill. Can trigger up to {{1}} time per round for each affected target. Lasts for {{3}} rounds. Cannot be dispelled. Cannot be stacked.",
+       "icon": "skillicon_31126301"
+      },
+      {
+       "name": "Bloodbrew - Moonlit Feast",
+       "text": "Attacks all enemies, dealing {{220%}} DMG, and inflicts {{1}} stack of [Bloodshadow Mark] on {{3}} random enemy heroes.\nFor each target inflicted with [Bloodshadow Mark], deals additional DMG equal to {{<20% of remaining Energy in [Bloodweb Reservoir]>}} (up to {{100%}} of Kashin Koji's ATK), then steals HP equal to {{<50% of Kashin Koji's ATK>}} from these {{3}} enemy heroes, storing {{100%}} of the stolen HP as Energy for Kashin Koji's [Bloodweb Reservoir].\n\n[Bloodshadow Mark]:\nEvery time affected target performs a Normal Attack, Skill, ULT/Mega ULT or Counterattack, Kashin Koji has {{50%}} chance to execute a Follow-Up Attack against them using her Skill. Can trigger up to {{1}} time per round for each affected target. Lasts for {{3}} rounds. Cannot be dispelled. Cannot be stacked.",
+       "icon": "skillicon_31126301"
+      }
+     ],
+     "awaken": [
+      {
+       "star": 2,
+       "kind": "passive",
+       "name": "Tactics (God)",
+       "text": "Tactics (God)\nIncreases Final DMG by {{10%}}\nIncreases Final DMG Reduction by {{10%}}",
+       "icon": "skillicon_1000452"
+      },
+      {
+       "star": 3,
+       "kind": "passive",
+       "name": "Lord of the Crimson Moon",
+       "text": "Increases own Pierce Rate by {{20%}} and ATK by {{20%}}.\nHealing effects received by Kashin Koji will not be converted into [Black Blood Corrosion].\nWhen other allied heroes trigger Lifesteal, stores {{<100% of the Lifesteal amount>}} as Energy for Kashin Koji's [Bloodweb Reservoir].\n\nWhen Kashin Koji's attacks trigger an enemy hero's HP Lock, Death Immunity, Revival, or Removal upon Death, restores HP equal to {{<50% of Kashin Koji's ATK>}} to all allied heroes, and stores Energy equal to {{<100% of Kashin Koji's ATK>}} for Kashin Koji's [Bloodweb Reservoir].\n\n[Crimson Bloodweb]:\nIncreases bearer's Skill DMG Reduction by {{30%}} and ATK by {{30%}}.\nInflicts {{1}} stack of [Web Bind] on the first target attacked each round.\nLasts the entire battle. Cannot be dispelled. Cannot be stacked.\n\n[Web Bind]:\nEvery time affected target performs a Normal Attack, Skill, ULT/Mega ULT, Follow-Up Attack or Counterattack, there is {{30%}} chance to prevent their next action. Disappears after preventing the action. Cannot be stacked.\n\n[Back Row Leader Skill]:\nAt the start of battle, grants [Crimson Bloodweb] to self and same-row allied heroes. For the first {{3}} rounds, increases the Lifesteal Rate of same-row allied heroes by {{15%}}.",
+       "icon": "skillicon_31126402"
+      },
+      {
+       "star": 4,
+       "kind": "passive",
+       "name": "Cross (God)",
+       "text": "Cross (God)\nIncreases Hero Base ATK and HP by {{12%}}",
+       "icon": "skillicon_1000456"
+      },
+      {
+       "star": 5,
+       "kind": "active",
+       "name": "Siphon - Blood Temptation",
+       "text": "Attacks a single enemy, prioritizing enemy hero with the lowest remaining HP, dealing {{360%}} DMG and stealing HP equal to {{<50% of Kashin Koji's ATK>}} from the target, then stores {{100%}} of the stolen HP as Energy for Kashin Koji's [Bloodweb Reservoir].\n\n[Bloodweb Reservoir]:\nAt the start of the round, if bearer's HP is below {{35%}} of their Max HP, consumes all Energy from [Bloodweb Reservoir] to restore HP equal to {{<80% of consumed Energy>}}. Can trigger up to {{2}} times per battle. [Bloodweb Reservoir]'s Energy capacity cannot exceed {{<600% of Kashin Koji's initial ATK upon entering battle>}}. Lasts the entire battle. Cannot be dispelled. Cannot be stacked.",
+       "icon": "skillicon_31126201"
+      },
+      {
+       "star": 6,
+       "kind": "passive",
+       "name": "Blood Mother - Lord of the Crimson Moon",
+       "text": "Increases own Pierce Rate by {{30%}} and ATK by {{30%}}.\nHealing effects received by Kashin Koji will not be converted into [Black Blood Corrosion].\nWhen other allied heroes trigger Lifesteal, stores {{<100% of the Lifesteal amount>}} as Energy for Kashin Koji's [Bloodweb Reservoir].\n\nWhen Kashin Koji's attacks trigger an enemy hero's HP Lock, Death Immunity, Revival, or Removal upon Death, restores HP equal to {{<50% of Kashin Koji's ATK>}} to all allied heroes, and stores Energy equal to {{<100% of Kashin Koji's ATK>}} for Kashin Koji's [Bloodweb Reservoir].\n\n[Crimson Bloodweb]:\nIncreases bearer's Skill DMG Reduction by {{30%}} and ATK by {{30%}}.\nInflicts {{1}} stack of [Web Bind] on the first target attacked each round.\nLasts the entire battle. Cannot be dispelled. Cannot be stacked.\n\n[Web Bind]:\nEvery time affected target performs a Normal Attack, Skill, ULT/Mega ULT, Follow-Up Attack or Counterattack, there is {{30%}} chance to prevent their next action. Disappears after preventing the action. Cannot be stacked.\n\n[Back Row Leader Skill]:\nAt the start of battle, grants [Crimson Bloodweb] to self and same-row allied heroes. For the first {{3}} rounds, increases the Lifesteal Rate of same-row allied heroes by {{15%}}.",
+       "icon": "skillicon_31126402"
+      },
+      {
+       "star": 7,
+       "kind": "active",
+       "name": "Shadowless - Moonlit Feast",
+       "text": "Attacks all enemies, dealing {{240%}} DMG, and inflicts {{1}} stack of [Bloodshadow Mark] on {{3}} random enemy heroes.\n\nFor each target inflicted with [Bloodshadow Mark], deals additional DMG equal to {{<20% of remaining Energy in [Bloodweb Reservoir]>}} (up to {{100%}} of Kashin Koji's ATK), then steals HP equal to {{<50% of Kashin Koji's ATK>}} from these {{3}} enemy heroes, storing {{100%}} of the stolen HP as Energy for Kashin Koji's [Bloodweb Reservoir].\n\n[Bloodshadow Mark]:\nEvery time affected target performs a Normal Attack, Skill, ULT/Mega ULT or Counterattack, Kashin Koji has {{50%}} chance to execute a Follow-Up Attack against them using her Skill. Can trigger up to {{1}} time per round for each affected target. Lasts for {{3}} rounds. Cannot be dispelled. Cannot be stacked.",
+       "icon": "skillicon_31126301"
+      },
+      {
+       "star": 4,
+       "kind": "passive",
+       "name": "Tactics (Supreme)",
+       "text": "Tactics (Supreme)\nIncreases Final DMG by {{10%}}.\nIncreases Final DMG Reduction by {{10%}}.\nIncreases Hero Tenacity by {{10%}}.",
+       "icon": "skillicon_1000442"
+      },
+      {
+       "star": 6,
+       "kind": "passive",
+       "name": "Cross (Supreme)",
+       "text": "Cross (Supreme)\nIncreases Hero Base ATK and HP by {{12%}}.\nIncreases Hero Tenacity by {{10%}}.",
+       "icon": "skillicon_1000446"
+      }
+     ],
+     "tracks": [
+      {
+       "name": "Flame",
+       "levels": [
+        {
+         "level": 1,
+         "attrs": "Total HP=1000; Total ATK=1000; Total DEF=1000",
+         "skill": {
+          "name": "Rite of Blood",
+          "text": "[Bloodweb Reservoir] Enhanced:\nAt the start of each ally round, increases bearer's DMG Bonus and DMG Reduction by {{<20% of remaining stored Energy>}} (up to {{50%}}). Cannot be dispelled. Lasts for {{1}} round.\n\n[Bloodshadow Mark] Enhanced:\nEvery time affected target is attacked by Kashin Koji, reduces their Crit DMG Res by {{25%}}. Cannot be dispelled. Cannot be stacked. Lasts for {{1}} round, with the duration of each application calculated independently.",
+          "icon": "skillicon_1014402"
+         }
+        },
+        {
+         "level": 2,
+         "attrs": "Total HP=2000; Total ATK=2000; Total DEF=2000",
+         "skill": {
+          "name": "Bloodsucking Threads",
+          "text": "Passive Skill Enhanced:\nIncreases own ULT DMG Bonus by {{30%}} and Lifesteal Rate by {{30%}}.\n{{100%}} of the HP gained by Kashin Koji through Lifesteal will be stored as Energy for [Bloodweb Reservoir].\n\n[Bloodweb Reservoir] Enhanced:\nWhen Kashin Koji enters battle or revives, gains Energy equal to {{<100% of own ATK>}}.",
+          "icon": "skillicon_1014402"
+         }
+        },
+        {
+         "level": 3,
+         "attrs": "Total HP=3300; Total ATK=3300; Total DEF=3300",
+         "skill": {
+          "name": "Rebirth in Blood",
+          "text": "Passive Skill Enhanced:\nWhen taking lethal DMG, Kashin Koji will not die and becomes untargetable, reviving at the start of the next ally round with {{50%}} HP and {{1000}} Fury.\nKashin Koji is immune to Control effects during the first {{1}} round after entering battle or reviving, and the base DMG coefficient of ULT/Mega ULT cast in the first {{1}} round is increased by {{100%}}.\n\n[Crimson Bloodweb] Enhanced:\nWhen bearer's remaining HP is above {{50%}} of their Max HP, increases their DMG Bonus by {{30%}}.\nWhen bearer's remaining HP is below {{50%}} of their Max HP, increases their Lifesteal Rate by {{15%}}.",
+          "icon": "skillicon_1014402"
+         }
+        }
+       ]
+      },
+      {
+       "name": "Cryolite",
+       "levels": [
+        {
+         "level": 1,
+         "attrs": "Total HP=2000; Total ATK=2000; Total DEF=2000",
+         "skill": {
+          "name": "Crimson Moon Tide",
+          "text": "Passive Skill Enhanced:\nIncreases own Crit Res by {{50%}} and Crit DMG Res by {{100%}}.\nWhen Kashin Koji performs a Normal Attack, Skill, ULT/Mega ULT, Follow-Up Attack or Counterattack, if the target hero is inflicted with [Bloodshadow Mark] and their HP is below {{50%}}, guarantees a Crit against them.\n\n[Bloodweb Reservoir] Enhanced:\nAt the end of each round, deals additional DMG equal to {{<15% of remaining Energy in [Bloodweb Reservoir]>}} to all enemy heroes, and reduces the DEF and Block Rate of all damaged enemy heroes by {{20%}}. Cannot be stacked. Lasts for {{2}} rounds.",
+          "icon": "skillicon_1014402"
+         }
+        },
+        {
+         "level": 2,
+         "attrs": "Total HP=3500; Total ATK=3500; Total DEF=3500",
+         "skill": {
+          "name": "Hymn of the Frenzied Moon",
+          "text": "Mega ULT:\nWhen Kashin Koji activates [Fury Soul] and gains {{1000}} Fury, ULT upgrades to Mega ULT.\n[Fury Soul]: Each time Kashin Koji gains {{2000}} Fury (ignores the Fury cap), activates [Fury Soul].\n\nMega ULT:\nConsumes [Fury Soul] and {{1000}} Fury to cast Mega ULT.\nAttacks all enemies, dealing {{280%}} DMG.\nInflicts {{1}} stack of [Bloodshadow Mark] on {{3}} random enemy heroes.\nFor each target inflicted with [Bloodshadow Mark], deals additional DMG equal to {{<20% of remaining Energy in [Bloodweb Reservoir]>}} (up to {{100%}} of Kashin Koji's ATK), then steals HP equal to {{<50% of Kashin Koji's ATK>}} from these {{3}} enemy heroes, storing {{100%}} of the stolen HP as Energy for Kashin Koji's [Bloodweb Reservoir].\nGrants [Crimson Feast] to Kashin Koji.\n\n[Crimson Feast]:\nIncreases bearer's Lifesteal Rate by {{25%}} and Pierce Rate by {{25%}}.\nWhen bearer performs a Normal Attack, Skill, ULT/Mega ULT, Follow-Up Attack or Counterattack, reduces the target's Crit Res by {{30%}} and DMG Reduction by {{30%}}. Cannot be stacked. Lasts for {{2}} rounds.\nWhile the effect lasts, bearer is guaranteed to cast her Skill, and after actively casting a Skill for the first time, executes {{1}} Follow-Up Attack using her Skill against all enemy heroes inflicted with [Bloodshadow Mark].\nLasts for {{2}} rounds. Cannot be dispelled. Cannot be stacked.",
+          "icon": "skillicon_1014402"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "icons": {
