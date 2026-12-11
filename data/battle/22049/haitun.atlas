@@ -1,0 +1,17 @@
+haitun.png
+size:512,128
+filter:Linear,Linear
+scale:0.16
+image/bi
+bounds:68,94,24,28
+image/shangzui
+bounds:360,4,66,43
+image/shenti
+bounds:2,2,356,120
+image/xiazui
+bounds:2,99,65,23
+image/yuji
+bounds:339,46,59,76
+rotate:180
+image/yuji1
+bounds:84,2,74,50

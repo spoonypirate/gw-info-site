@@ -1,0 +1,2582 @@
+{
+ "families": [
+  {
+   "family": "1001",
+   "name": "Tsuruhime",
+   "tiers": [
+    {
+     "id": "1001",
+     "grade": "SR",
+     "star": 4,
+     "model": "1001",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1002",
+   "name": "Chacha",
+   "tiers": [
+    {
+     "id": "1002",
+     "grade": "SR",
+     "star": 4,
+     "model": "1002",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1003",
+   "name": "Lancelot",
+   "tiers": [
+    {
+     "id": "1003",
+     "grade": "SR",
+     "star": 4,
+     "model": "1003",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1004",
+   "name": "Mori Ranmaru",
+   "tiers": [
+    {
+     "id": "1004",
+     "grade": "SR",
+     "star": 4,
+     "model": "1004",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1005",
+   "name": "Nene",
+   "tiers": [
+    {
+     "id": "1005",
+     "grade": "SR",
+     "star": 4,
+     "model": "1005",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1006",
+   "name": "Maeda Toshiie",
+   "tiers": [
+    {
+     "id": "1006",
+     "grade": "SR",
+     "star": 4,
+     "model": "1006",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1007",
+   "name": "Maeda Keiji",
+   "tiers": [
+    {
+     "id": "1007",
+     "grade": "SR",
+     "star": 4,
+     "model": "1007",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1008",
+   "name": "Augustus",
+   "tiers": [
+    {
+     "id": "1008",
+     "grade": "SR",
+     "star": 4,
+     "model": "1008",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1009",
+   "name": "Sarutobi Sasuke",
+   "tiers": [
+    {
+     "id": "1009",
+     "grade": "SR",
+     "star": 4,
+     "model": "1009",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1010",
+   "name": "Shamiram",
+   "tiers": [
+    {
+     "id": "1010",
+     "grade": "SR",
+     "star": 4,
+     "model": "1010",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1011",
+   "name": "Imagawa Yoshimoto",
+   "tiers": [
+    {
+     "id": "1011",
+     "grade": "SR",
+     "star": 4,
+     "model": "1011",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1012",
+   "name": "Sanada Yukimura",
+   "tiers": [
+    {
+     "id": "1012",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1012",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    },
+    {
+     "id": "21012",
+     "grade": "UR",
+     "star": 6,
+     "model": "21012",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "22012",
+       "name": "Symphony·Sanada Yukimura",
+       "model": "22012",
+       "first_seen": "baseline"
+      }
+     ]
+    },
+    {
+     "id": "31012",
+     "grade": "UR·EX",
+     "star": 7,
+     "model": "31012",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "32012",
+       "name": "Symphony • Sanada Yukimura(UR-EX)",
+       "model": "32012",
+       "first_seen": "baseline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "family": "1013",
+   "name": "Honda Komatsu",
+   "tiers": [
+    {
+     "id": "1013",
+     "grade": "SR",
+     "star": 4,
+     "model": "1013",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1014",
+   "name": "Naoe Kanetsugu",
+   "tiers": [
+    {
+     "id": "1014",
+     "grade": "SR",
+     "star": 4,
+     "model": "1014",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1015",
+   "name": "Yekaterina",
+   "tiers": [
+    {
+     "id": "1015",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1015",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    },
+    {
+     "id": "21015",
+     "grade": "UR",
+     "star": 6,
+     "model": "21015",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "22015",
+       "name": "Symphony Yekaterina",
+       "model": "22015",
+       "first_seen": "baseline"
+      }
+     ]
+    },
+    {
+     "id": "31015",
+     "grade": "UR·EX",
+     "star": 7,
+     "model": "31015",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "32015",
+       "name": "Symphony • Yekaterina(UR-EX)",
+       "model": "32015",
+       "first_seen": "baseline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "family": "1016",
+   "name": "Oda Nobunaga",
+   "tiers": [
+    {
+     "id": "1016",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1016",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1017",
+   "name": "Napoleon",
+   "tiers": [
+    {
+     "id": "1017",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1017",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1018",
+   "name": "Mori Motonari",
+   "tiers": [
+    {
+     "id": "1018",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1018",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1019",
+   "name": "Akechi Mitsuhide",
+   "tiers": [
+    {
+     "id": "1019",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1019",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1020",
+   "name": "Honda Tadakatsu",
+   "tiers": [
+    {
+     "id": "1020",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1020",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1021",
+   "name": "Takeda Shingen",
+   "tiers": [
+    {
+     "id": "1021",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1021",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1022",
+   "name": "Uesugi Kenshin",
+   "tiers": [
+    {
+     "id": "1022",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1022",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1023",
+   "name": "Tokugawa Ieyasu",
+   "tiers": [
+    {
+     "id": "1023",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1023",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1024",
+   "name": "Minamoto no Yoshitsune",
+   "tiers": [
+    {
+     "id": "1024",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1024",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1025",
+   "name": "Date Masamune",
+   "tiers": [
+    {
+     "id": "1025",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1025",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    },
+    {
+     "id": "21025",
+     "grade": "UR",
+     "star": 6,
+     "model": "21025",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "22025",
+       "name": null,
+       "model": "22025",
+       "first_seen": "baseline"
+      }
+     ]
+    },
+    {
+     "id": "31025",
+     "grade": "UR·EX",
+     "star": 7,
+     "model": "31025",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "32025",
+       "name": "Symphony • Date Masamune(UR-EX)",
+       "model": "32025",
+       "first_seen": "baseline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "family": "1026",
+   "name": "Tachibana Ginchiyo",
+   "tiers": [
+    {
+     "id": "1026",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1026",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1027",
+   "name": "Tachibana Dosetsu",
+   "tiers": [
+    {
+     "id": "1027",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1027",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1028",
+   "name": "Musashibo Benkei",
+   "tiers": [
+    {
+     "id": "1028",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1028",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1029",
+   "name": "Saito Kichou",
+   "tiers": [
+    {
+     "id": "1029",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1029",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    },
+    {
+     "id": "21029",
+     "grade": "UR",
+     "star": 6,
+     "model": "21029",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1030",
+   "name": "Taira no Kiyomori",
+   "tiers": [
+    {
+     "id": "1030",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1030",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1031",
+   "name": "Hattori Hanzo",
+   "tiers": [
+    {
+     "id": "1031",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1031",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1032",
+   "name": "King Arthur",
+   "tiers": [
+    {
+     "id": "1032",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1032",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1033",
+   "name": "Elizabeth",
+   "tiers": [
+    {
+     "id": "1033",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1033",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1034",
+   "name": "Bismarck",
+   "tiers": [
+    {
+     "id": "1034",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1034",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1035",
+   "name": "Zhou Yu",
+   "tiers": [
+    {
+     "id": "1035",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1035",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1036",
+   "name": "Friedrich",
+   "tiers": [
+    {
+     "id": "1036",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1036",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1037",
+   "name": "Zhuge Kongming",
+   "tiers": [
+    {
+     "id": "1037",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1037",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1038",
+   "name": "Mordred",
+   "tiers": [
+    {
+     "id": "1038",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1038",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1039",
+   "name": "Merlin",
+   "tiers": [
+    {
+     "id": "1039",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1039",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    },
+    {
+     "id": "21039",
+     "grade": "UR",
+     "star": 6,
+     "model": "21039",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "22039",
+       "name": "Symphony Merlin",
+       "model": "22039",
+       "first_seen": "baseline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "family": "1040",
+   "name": "Cleopatra",
+   "tiers": [
+    {
+     "id": "1040",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1040",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1041",
+   "name": "Zhao Zilong",
+   "tiers": [
+    {
+     "id": "1041",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1041",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    },
+    {
+     "id": "21041",
+     "grade": "UR",
+     "star": 6,
+     "model": "21041",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "22041",
+       "name": "Symphony Zhao Zilong",
+       "model": "22041",
+       "first_seen": "baseline"
+      }
+     ]
+    },
+    {
+     "id": "31041",
+     "grade": "UR·EX",
+     "star": 7,
+     "model": "31041",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "32041",
+       "name": "Symphony • Zhao Zilong(UR-EX)",
+       "model": "32041",
+       "first_seen": "baseline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "family": "1042",
+   "name": "Siegfried",
+   "tiers": [
+    {
+     "id": "1042",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1042",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1043",
+   "name": "Constantine",
+   "tiers": [
+    {
+     "id": "1043",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1043",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    },
+    {
+     "id": "21043",
+     "grade": "UR",
+     "star": 6,
+     "model": "21043",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "22043",
+       "name": "Symphony Constantine",
+       "model": "22043",
+       "first_seen": "baseline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "family": "1044",
+   "name": "Caesar",
+   "tiers": [
+    {
+     "id": "1044",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1044",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    },
+    {
+     "id": "21044",
+     "grade": "UR",
+     "star": 6,
+     "model": "21044",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "22044",
+       "name": "Symphony Caesar",
+       "model": "22044",
+       "first_seen": "baseline"
+      }
+     ]
+    },
+    {
+     "id": "31044",
+     "grade": "UR·EX",
+     "star": 7,
+     "model": "31044",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "32044",
+       "name": "Symphony • Caesar(UR-EX)",
+       "model": "32044",
+       "first_seen": "baseline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "family": "1045",
+   "name": "Kobayakawa Hideaki",
+   "tiers": [
+    {
+     "id": "1045",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1045",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1046",
+   "name": "Leonidas I",
+   "tiers": [
+    {
+     "id": "1046",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1046",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1047",
+   "name": "Ishida Mitsunari",
+   "tiers": [
+    {
+     "id": "1047",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1047",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1048",
+   "name": "Okita Soji",
+   "tiers": [
+    {
+     "id": "1048",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1048",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    },
+    {
+     "id": "21048",
+     "grade": "UR",
+     "star": 6,
+     "model": "21048",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1049",
+   "name": "Christain",
+   "tiers": [
+    {
+     "id": "1049",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1049",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    },
+    {
+     "id": "21049",
+     "grade": "UR",
+     "star": 6,
+     "model": "21049",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "22049",
+       "name": "Symphony·Christain",
+       "model": "22049",
+       "first_seen": "baseline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "family": "1050",
+   "name": "Sakamoto Ryoma",
+   "tiers": [
+    {
+     "id": "1050",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1050",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1051",
+   "name": "Takenaka Hanbei",
+   "tiers": [
+    {
+     "id": "1051",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1051",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1052",
+   "name": "Genghis Khan",
+   "tiers": [
+    {
+     "id": "1052",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1052",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1053",
+   "name": "Toyotomi Hideyoshi",
+   "tiers": [
+    {
+     "id": "1053",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1053",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1054",
+   "name": "Guan Yu",
+   "tiers": [
+    {
+     "id": "1054",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1054",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1055",
+   "name": "Miyamoto Musashi",
+   "tiers": [
+    {
+     "id": "1055",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1055",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1056",
+   "name": "Sasaki Kojiro",
+   "tiers": [
+    {
+     "id": "1056",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1056",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1057",
+   "name": "Diaochan",
+   "tiers": [
+    {
+     "id": "1057",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1057",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1058",
+   "name": "Lv Bu",
+   "tiers": [
+    {
+     "id": "1058",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1058",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    },
+    {
+     "id": "21058",
+     "grade": "UR",
+     "star": 6,
+     "model": "21058",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "22058",
+       "name": "Symphony Lv Bu",
+       "model": "22058",
+       "first_seen": "baseline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "family": "1059",
+   "name": "Tachibana Muneshige",
+   "tiers": [
+    {
+     "id": "1059",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1059",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1060",
+   "name": "Cao Cao",
+   "tiers": [
+    {
+     "id": "1060",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1060",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1061",
+   "name": "Alexander",
+   "tiers": [
+    {
+     "id": "1061",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1061",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1062",
+   "name": "Beowulf",
+   "tiers": [
+    {
+     "id": "1062",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1062",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1063",
+   "name": "Shizuka Gozen",
+   "tiers": [
+    {
+     "id": "1063",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1063",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1064",
+   "name": "Frankenstein",
+   "tiers": [
+    {
+     "id": "1064",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1064",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1065",
+   "name": "Ying Zheng",
+   "tiers": [
+    {
+     "id": "1065",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1065",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1066",
+   "name": "Zhang Fei",
+   "tiers": [
+    {
+     "id": "1066",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1066",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1067",
+   "name": "Joan of Arc",
+   "tiers": [
+    {
+     "id": "1067",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1067",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "1068",
+   "name": "Medea",
+   "tiers": [
+    {
+     "id": "1068",
+     "grade": "SSR",
+     "star": 5,
+     "model": "1068",
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "21070",
+   "name": "Charlemagne",
+   "tiers": [
+    {
+     "id": "21070",
+     "grade": "UR",
+     "star": 6,
+     "model": "21070",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "22070",
+       "name": "Symphony Charlemagne",
+       "model": "22070",
+       "first_seen": "baseline"
+      }
+     ]
+    },
+    {
+     "id": "31070",
+     "grade": "UR·EX",
+     "star": 7,
+     "model": "31070",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "32070",
+       "name": null,
+       "model": "32070",
+       "first_seen": "baseline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "family": "21072",
+   "name": "Chosokabe Motochika",
+   "tiers": [
+    {
+     "id": "21072",
+     "grade": "UR",
+     "star": 6,
+     "model": "21072",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "22072",
+       "name": "Symphony • Chosokabe Motochika",
+       "model": "22072",
+       "first_seen": "baseline"
+      }
+     ]
+    },
+    {
+     "id": "31072",
+     "grade": "UR·EX",
+     "star": 7,
+     "model": "31072",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "32072",
+       "name": "Symphony • Chosokabe Motochika(UR-EX)",
+       "model": "32072",
+       "first_seen": "baseline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "family": "21073",
+   "name": "Abe no Seimei",
+   "tiers": [
+    {
+     "id": "21073",
+     "grade": "UR",
+     "star": 6,
+     "model": "21073",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "22073",
+       "name": "Symphony Abe no Seimei",
+       "model": "22073",
+       "first_seen": "baseline"
+      }
+     ]
+    },
+    {
+     "id": "31073",
+     "grade": "UR·EX",
+     "star": 7,
+     "model": "31073",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "32073",
+       "name": "Symphony • Odysseus(UR-EX)",
+       "model": "32073",
+       "first_seen": "baseline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "family": "21074",
+   "name": "Attila",
+   "tiers": [
+    {
+     "id": "21074",
+     "grade": "UR",
+     "star": 6,
+     "model": "21074",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "22074",
+       "name": null,
+       "model": "22074",
+       "first_seen": "baseline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "family": "21075",
+   "name": "Yuki Onna",
+   "tiers": [
+    {
+     "id": "21075",
+     "grade": "UR",
+     "star": 6,
+     "model": "21075",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "22075",
+       "name": "Symphony Yuki Onna",
+       "model": "22075",
+       "first_seen": "baseline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "family": "21076",
+   "name": "Brynhild",
+   "tiers": [
+    {
+     "id": "21076",
+     "grade": "UR",
+     "star": 6,
+     "model": "21076",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "22076",
+       "name": "Symphony Brynhildr",
+       "model": "22076",
+       "first_seen": "baseline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "family": "21077",
+   "name": "Solomon",
+   "tiers": [
+    {
+     "id": "21077",
+     "grade": "UR",
+     "star": 6,
+     "model": "21077",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "22077",
+       "name": "Symphony·Solomon",
+       "model": "22077",
+       "first_seen": "baseline"
+      }
+     ]
+    },
+    {
+     "id": "31077",
+     "grade": "UR·EX",
+     "star": 7,
+     "model": "31077",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "32077",
+       "name": null,
+       "model": "32077",
+       "first_seen": "baseline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "family": "21078",
+   "name": "Tomoe Gozen",
+   "tiers": [
+    {
+     "id": "21078",
+     "grade": "UR",
+     "star": 6,
+     "model": "21078",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "22078",
+       "name": "Symphony·Tomoe Gozen",
+       "model": "22078",
+       "first_seen": "baseline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "family": "21079",
+   "name": "Gawain",
+   "tiers": [
+    {
+     "id": "21079",
+     "grade": "UR",
+     "star": 6,
+     "model": "21079",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "22079",
+       "name": "Symphony·Gawain",
+       "model": "22079",
+       "first_seen": "baseline"
+      }
+     ]
+    },
+    {
+     "id": "31079",
+     "grade": "UR·EX",
+     "star": 7,
+     "model": "31079",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "32079",
+       "name": "Symphony • Gawain(UR-EX)",
+       "model": "32079",
+       "first_seen": "baseline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "family": "21080",
+   "name": "Ma Chao",
+   "tiers": [
+    {
+     "id": "21080",
+     "grade": "UR",
+     "star": 6,
+     "model": "21080",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "22080",
+       "name": "Symphony Ma Chao",
+       "model": "22080",
+       "first_seen": "baseline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "family": "21081",
+   "name": "Astolfo",
+   "tiers": [
+    {
+     "id": "21081",
+     "grade": "UR",
+     "star": 6,
+     "model": "21081",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "22081",
+       "name": null,
+       "model": "22081",
+       "first_seen": "baseline"
+      }
+     ]
+    },
+    {
+     "id": "31081",
+     "grade": "UR·EX",
+     "star": 7,
+     "model": "31081",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "21082",
+   "name": "Liu Bei",
+   "tiers": [
+    {
+     "id": "21082",
+     "grade": "UR",
+     "star": 6,
+     "model": "21082",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "22082",
+       "name": "Symphony Liu Bei",
+       "model": "22082",
+       "first_seen": "baseline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "family": "21083",
+   "name": "Swift Gale - Cu Chulainn",
+   "tiers": [
+    {
+     "id": "21083",
+     "grade": "UR",
+     "star": 6,
+     "model": "21083",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "22083",
+       "name": "Symphony Cu Chulainn",
+       "model": "22083",
+       "first_seen": "baseline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "family": "21084",
+   "name": "Himiko",
+   "tiers": [
+    {
+     "id": "21084",
+     "grade": "UR",
+     "star": 6,
+     "model": "21084",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "22084",
+       "name": null,
+       "model": "22084",
+       "first_seen": "baseline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "family": "21085",
+   "name": "Heracles",
+   "tiers": [
+    {
+     "id": "21085",
+     "grade": "UR",
+     "star": 6,
+     "model": "21085",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "22085",
+       "name": "Symphony Heracles",
+       "model": "22085",
+       "first_seen": "baseline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "family": "21086",
+   "name": "Mephisto",
+   "tiers": [
+    {
+     "id": "21086",
+     "grade": "UR",
+     "star": 6,
+     "model": "21086",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "21087",
+   "name": "Nero Claudius",
+   "tiers": [
+    {
+     "id": "21087",
+     "grade": "UR",
+     "star": 6,
+     "model": "21087",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "22087",
+       "name": "Symphony Nero",
+       "model": "22087",
+       "first_seen": "baseline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "family": "21088",
+   "name": "Gilgamesh",
+   "tiers": [
+    {
+     "id": "21088",
+     "grade": "UR",
+     "star": 6,
+     "model": "21088",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "22088",
+       "name": "Symphony Gilgamesh",
+       "model": "22088",
+       "first_seen": "baseline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "family": "21089",
+   "name": "Sakata Kintoki",
+   "tiers": [
+    {
+     "id": "21089",
+     "grade": "UR",
+     "star": 6,
+     "model": "21089",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "22089",
+       "name": "Symphony Sakata Kintoki",
+       "model": "22089",
+       "first_seen": "baseline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "family": "21090",
+   "name": "Huang Zhong",
+   "tiers": [
+    {
+     "id": "21090",
+     "grade": "UR",
+     "star": 6,
+     "model": "21090",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "22090",
+       "name": "Symphony Huang Zhong",
+       "model": "22090",
+       "first_seen": "baseline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "family": "21101",
+   "name": "Achilles",
+   "tiers": [
+    {
+     "id": "21101",
+     "grade": "UR",
+     "star": 6,
+     "model": "21101",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "21102",
+   "name": "",
+   "tiers": [
+    {
+     "id": "21102",
+     "grade": "UR",
+     "star": 6,
+     "model": null,
+     "pet": false,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "21104",
+   "name": "Li Bai",
+   "tiers": [
+    {
+     "id": "21104",
+     "grade": "UR",
+     "star": 6,
+     "model": "21104",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "31103",
+   "name": "Tamamo no Mae",
+   "tiers": [
+    {
+     "id": "31103",
+     "grade": "UR·EX",
+     "star": 7,
+     "model": "31103",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "32103",
+       "name": "Symphony • Tamamo no Mae(UR-EX)",
+       "model": "32103",
+       "first_seen": "baseline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "family": "31105",
+   "name": "Kamiizumi Nobutsuna",
+   "tiers": [
+    {
+     "id": "31105",
+     "grade": "UR·EX",
+     "star": 7,
+     "model": "31105",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "32105",
+       "name": "Symphony • Kamiizumi Nobutsuna(UR-EX)",
+       "model": "32105",
+       "first_seen": "baseline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "family": "31106",
+   "name": "Perseus",
+   "tiers": [
+    {
+     "id": "31106",
+     "grade": "UR·EX",
+     "star": 7,
+     "model": "31106",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "32106",
+       "name": "Symphony • Perseus(UR-EX)",
+       "model": "32106",
+       "first_seen": "baseline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "family": "31107",
+   "name": "Dante",
+   "tiers": [
+    {
+     "id": "31107",
+     "grade": "UR·EX",
+     "star": 7,
+     "model": "31107",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "32107",
+       "name": "Symphony Dante(UR-EX)",
+       "model": "32107",
+       "first_seen": "baseline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "family": "31108",
+   "name": "Da Vinci",
+   "tiers": [
+    {
+     "id": "31108",
+     "grade": "UR·EX",
+     "star": 7,
+     "model": "31108",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "32108",
+       "name": "Symphony Leonardo da Vinci(UR-EX)",
+       "model": "32108",
+       "first_seen": "baseline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "family": "31109",
+   "name": "Orion",
+   "tiers": [
+    {
+     "id": "31109",
+     "grade": "UR·EX",
+     "star": 7,
+     "model": "31109",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "32109",
+       "name": "Symphony • Orion(UR-EX)",
+       "model": "32109",
+       "first_seen": "baseline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "family": "31110",
+   "name": "Yao Bikuni",
+   "tiers": [
+    {
+     "id": "31110",
+     "grade": "UR·EX",
+     "star": 7,
+     "model": "31110",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "32110",
+       "name": null,
+       "model": "32110",
+       "first_seen": "baseline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "family": "31111",
+   "name": "Xiang Yu",
+   "tiers": [
+    {
+     "id": "31111",
+     "grade": "UR·EX",
+     "star": 7,
+     "model": "31111",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "32111",
+       "name": "Symphony • Xiang Yu(UR-EX)",
+       "model": "32111",
+       "first_seen": "baseline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "family": "31112",
+   "name": "Ashiya Doman",
+   "tiers": [
+    {
+     "id": "31112",
+     "grade": "UR·EX",
+     "star": 7,
+     "model": "31112",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "32112",
+       "name": "Symphony • Ashiya Doman(UR-EX)",
+       "model": "32112",
+       "first_seen": "baseline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "family": "31113",
+   "name": "Romulus",
+   "tiers": [
+    {
+     "id": "31113",
+     "grade": "UR·EX",
+     "star": 7,
+     "model": "31113",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "32113",
+       "name": "Symphony • Romulus(UR-EX)",
+       "model": "32113",
+       "first_seen": "baseline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "family": "31114",
+   "name": "Scathach",
+   "tiers": [
+    {
+     "id": "31114",
+     "grade": "UR·EX",
+     "star": 7,
+     "model": "31114",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "32114",
+       "name": "Symphony Leonardo Scathach(UR-EX)",
+       "model": "32114",
+       "first_seen": "baseline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "family": "31115",
+   "name": "Minamoto no Raikou",
+   "tiers": [
+    {
+     "id": "31115",
+     "grade": "UR·EX",
+     "star": 7,
+     "model": "31115",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "32115",
+       "name": "Symphony • Minamoto no Raikou(UR-EX)",
+       "model": "32115",
+       "first_seen": "baseline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "family": "31116",
+   "name": "Odysseus",
+   "tiers": [
+    {
+     "id": "31116",
+     "grade": "UR·EX",
+     "star": 7,
+     "model": "31116",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "32116",
+       "name": "Symphony • Odysseus(UR-EX)",
+       "model": "32116",
+       "first_seen": "baseline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "family": "31117",
+   "name": "Sanzang",
+   "tiers": [
+    {
+     "id": "31117",
+     "grade": "UR·EX",
+     "star": 7,
+     "model": "31117",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "32117",
+       "name": "Symphony • Sanzang(UR-EX)",
+       "model": "32117",
+       "first_seen": "baseline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "family": "31118",
+   "name": "Tsukahara Bokuden",
+   "tiers": [
+    {
+     "id": "31118",
+     "grade": "UR·EX",
+     "star": 7,
+     "model": "31118",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "32118",
+       "name": "Symphony • Tsukahara Bokuden(UR-EX)",
+       "model": "32118",
+       "first_seen": "baseline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "family": "31119",
+   "name": "Morgan",
+   "tiers": [
+    {
+     "id": "31119",
+     "grade": "UR·EX",
+     "star": 7,
+     "model": "31119",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "32119",
+       "name": "Symphony • Morgan(UR-EX)",
+       "model": "32119",
+       "first_seen": "baseline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "family": "31120",
+   "name": "Hannibal Barca",
+   "tiers": [
+    {
+     "id": "31120",
+     "grade": "UR·EX",
+     "star": 7,
+     "model": "31120",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "32120",
+       "name": "Symphony • Hannibal Barca(UR-EX)",
+       "model": "32120",
+       "first_seen": "baseline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "family": "31121",
+   "name": "Oberon",
+   "tiers": [
+    {
+     "id": "31121",
+     "grade": "UR·EX",
+     "star": 7,
+     "model": "31121",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "32121",
+       "name": "Symphony • Oberon(UR-EX)",
+       "model": "32121",
+       "first_seen": "baseline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "family": "31122",
+   "name": "Yagyu Jubei",
+   "tiers": [
+    {
+     "id": "31122",
+     "grade": "UR·EX",
+     "star": 7,
+     "model": "31122",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "32122",
+       "name": null,
+       "model": "32122",
+       "first_seen": "baseline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "family": "31123",
+   "name": "Liu Bang",
+   "tiers": [
+    {
+     "id": "31123",
+     "grade": "UR·EX",
+     "star": 7,
+     "model": "31123",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "32123",
+       "name": null,
+       "model": "32123",
+       "first_seen": "baseline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "family": "31124",
+   "name": "Richard",
+   "tiers": [
+    {
+     "id": "31124",
+     "grade": "UR·EX",
+     "star": 7,
+     "model": "31124",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": [
+      {
+       "id": "32124",
+       "name": null,
+       "model": "32124",
+       "first_seen": "baseline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "family": "31125",
+   "name": "Yamato Takeru",
+   "tiers": [
+    {
+     "id": "31125",
+     "grade": "UR·EX",
+     "star": 7,
+     "model": "31125",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "31126",
+   "name": "Kashin Koji",
+   "tiers": [
+    {
+     "id": "31126",
+     "grade": "UR·EX",
+     "star": 7,
+     "model": "31126",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  },
+  {
+   "family": "31127",
+   "name": "Dong Zhuo",
+   "tiers": [
+    {
+     "id": "31127",
+     "grade": "UR·EX",
+     "star": 7,
+     "model": "31127",
+     "pet": true,
+     "first_seen": "baseline",
+     "skins": []
+    }
+   ]
+  }
+ ],
+ "shikigami": [
+  {
+   "id": "80001",
+   "name": "Monoear Pig",
+   "model": "80001",
+   "painting": "80001",
+   "painting_skeleton": "Painting_80001",
+   "first_seen": "baseline"
+  },
+  {
+   "id": "81001",
+   "name": "Inugami",
+   "model": "81001",
+   "painting": "81001",
+   "painting_skeleton": "Painting_81001",
+   "first_seen": "baseline"
+  },
+  {
+   "id": "81002",
+   "name": "Cloudwalker Bull",
+   "model": "81002",
+   "painting": "81002",
+   "painting_skeleton": "Painting_81002",
+   "first_seen": "baseline"
+  },
+  {
+   "id": "81003",
+   "name": "Bai Ze",
+   "model": "81003",
+   "painting": "81003",
+   "painting_skeleton": "Painting_81003",
+   "first_seen": "baseline"
+  },
+  {
+   "id": "81004",
+   "name": "Bastet",
+   "model": "81004",
+   "painting": "81004",
+   "painting_skeleton": "Painting_81004",
+   "first_seen": "baseline"
+  },
+  {
+   "id": "81005",
+   "name": "Nine-Colored Deer",
+   "model": "81005",
+   "painting": "81005",
+   "painting_skeleton": "Painting_81005",
+   "first_seen": "baseline"
+  },
+  {
+   "id": "81006",
+   "name": "Hecatoncheir",
+   "model": "81006",
+   "painting": "81006",
+   "painting_skeleton": "81006",
+   "first_seen": "baseline"
+  },
+  {
+   "id": "81007",
+   "name": "Undine",
+   "model": "81007",
+   "painting": "81007",
+   "painting_skeleton": "81007",
+   "first_seen": "baseline"
+  },
+  {
+   "id": "81008",
+   "name": "Thunderbolt",
+   "model": "81008",
+   "painting": "81008",
+   "painting_skeleton": "Painting_81008",
+   "first_seen": "baseline"
+  },
+  {
+   "id": "81009",
+   "name": "Balthazar",
+   "model": "81009",
+   "painting": "81009",
+   "painting_skeleton": "Painting_81009",
+   "first_seen": "baseline"
+  },
+  {
+   "id": "81010",
+   "name": "Wildspirit Hound",
+   "model": "81010",
+   "painting": "81010",
+   "painting_skeleton": "Painting_81010",
+   "first_seen": "baseline"
+  },
+  {
+   "id": "81011",
+   "name": "Taowu",
+   "model": "81011",
+   "painting": "81011",
+   "painting_skeleton": "Painting_81011",
+   "first_seen": "baseline"
+  },
+  {
+   "id": "81012",
+   "name": "Lylin",
+   "model": "81012",
+   "painting": "81012",
+   "painting_skeleton": "Painting_81012",
+   "first_seen": "baseline"
+  },
+  {
+   "id": "81013",
+   "name": "Thunderclaw",
+   "model": "81013",
+   "painting": "81013",
+   "painting_skeleton": "Painting_81013",
+   "first_seen": "baseline"
+  },
+  {
+   "id": "81014",
+   "name": "Hanuman",
+   "model": "81014",
+   "painting": "81014",
+   "painting_skeleton": "Painting_81014",
+   "first_seen": "baseline"
+  },
+  {
+   "id": "82001",
+   "name": "Yamata no Orochi",
+   "model": "82001",
+   "painting": "82001",
+   "painting_skeleton": "Painting_82001",
+   "first_seen": "baseline"
+  },
+  {
+   "id": "82002",
+   "name": "Phoenix",
+   "model": "82002",
+   "painting": "82002",
+   "painting_skeleton": "Painting_82002",
+   "first_seen": "baseline"
+  },
+  {
+   "id": "82003",
+   "name": "Pegasus",
+   "model": "82003",
+   "painting": "82003",
+   "painting_skeleton": "Painting_82003",
+   "first_seen": "baseline"
+  },
+  {
+   "id": "82004",
+   "name": "Typhon",
+   "model": "82004",
+   "painting": "82004",
+   "painting_skeleton": "Painting_82004",
+   "first_seen": "baseline"
+  },
+  {
+   "id": "82005",
+   "name": "Qiongqi",
+   "model": "82005",
+   "painting": "82005",
+   "painting_skeleton": "Painting_82005",
+   "first_seen": "baseline"
+  },
+  {
+   "id": "82006",
+   "name": "Leviathan",
+   "model": "82006",
+   "painting": "82006",
+   "painting_skeleton": "Painting_82006",
+   "first_seen": "baseline"
+  },
+  {
+   "id": "82007",
+   "name": "Kirin",
+   "model": "82007",
+   "painting": "82007",
+   "painting_skeleton": "82007",
+   "first_seen": "baseline"
+  },
+  {
+   "id": "82008",
+   "name": "Salamander",
+   "model": "82008",
+   "painting": "82008",
+   "painting_skeleton": "Painting_82008",
+   "first_seen": "baseline"
+  },
+  {
+   "id": "82009",
+   "name": "​​Helios",
+   "model": "82009",
+   "painting": "82009",
+   "painting_skeleton": "Painting_82009",
+   "first_seen": "baseline"
+  },
+  {
+   "id": "82010",
+   "name": "Thanatos",
+   "model": "82010",
+   "painting": "82010",
+   "painting_skeleton": "Painting_82010",
+   "first_seen": "baseline"
+  },
+  {
+   "id": "82011",
+   "name": "Nidhogg",
+   "model": "82011",
+   "painting": "82011",
+   "painting_skeleton": "Painting_82011",
+   "first_seen": "baseline"
+  },
+  {
+   "id": "82012",
+   "name": "Azi Dahaka",
+   "model": "82012",
+   "painting": "82012",
+   "painting_skeleton": "Painting_82012",
+   "first_seen": "baseline"
+  },
+  {
+   "id": "82013",
+   "name": "Caradoc",
+   "model": "82013",
+   "painting": "82013",
+   "painting_skeleton": "Painting_82013",
+   "first_seen": "baseline"
+  },
+  {
+   "id": "82014",
+   "name": "Garm",
+   "model": "82014",
+   "painting": "82014",
+   "painting_skeleton": "Painting_82014",
+   "first_seen": "baseline"
+  },
+  {
+   "id": "82015",
+   "name": "Tiamat",
+   "model": "82015",
+   "painting": "82015",
+   "painting_skeleton": "Painting_82015",
+   "first_seen": "baseline"
+  }
+ ]
+}

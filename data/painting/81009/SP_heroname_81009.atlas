@@ -1,0 +1,9 @@
+SP_heroname_81009.png
+size:512,128
+filter:Linear,Linear
+en
+bounds:0,20,308,60
+offsets:1,1,310,62
+ssr
+bounds:309,0,150,80
+offsets:1,1,152,82

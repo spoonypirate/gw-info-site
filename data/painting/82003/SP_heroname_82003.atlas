@@ -1,0 +1,13 @@
+SP_heroname_82003.png
+size:512,128
+filter:Linear,Linear
+82003yw
+bounds:0,0,254,75
+offsets:3,0,262,83
+ur
+bounds:255,0,124,75
+offsets:1,1,126,77
+ur1
+bounds:380,2,73,68
+offsets:7,8,81,80
+rotate:90
